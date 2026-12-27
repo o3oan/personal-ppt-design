@@ -1,83 +1,298 @@
 # Personal PPT Design
 
-做可編輯簡報的 Skill：從來源材料製作、改版、局部精修或評論，內附程式繪製的插畫素材。
+Personal PPT Design 是一個專門用於簡報設計與製作的 AI Skill，適用於 Claude Code、Codex 等支援 Skill 的 AI 工具。
 
-Copyright (c) 2026 Anna。本套件的程式、文件與插畫以 [MIT License](LICENSE) 授權；不含第三方圖片素材與字型。依賴套件另有授權，見 [Third party notices](THIRD_PARTY_NOTICES.md)。
+你可以提供一份研究報告、會議資料、簡報大綱，甚至是已經完成的 PowerPoint，請 AI 協助整理內容、規劃頁面、設計圖表與插畫，最後產出可以繼續編輯的 PowerPoint 檔案。
 
-將來源材料製成可編輯的簡報，也可針對既有簡報改版、局部精修或評論。從資料關係決定構圖：比較需要共同基準，精確查值需要清楚的欄列，假設關係需要可辨認的連線。以留白、精確對齊與字體層級建立節奏，保留會影響判讀的限制、單位與來源。
+這個 Skill 的開發初衷，是希望減少 AI 生成簡報時常見的制式感。設計上以日常學習與工作中常見的簡報風格為基礎，從字體、配色、版面配置、資訊呈現到文案撰寫，都盡可能貼近一般人製作簡報的習慣，並內建簡報製作與品質檢查工具。
 
-## 三種風格
+[下載 Skill（ZIP）](https://github.com/o3oan/personal-ppt-design/archive/refs/heads/main.zip) · [如何使用](#如何使用) · [使用範例](#使用範例) · [設計風格](#設計風格) · [常見問題](#常見問題)
 
-沒有指定時用扁平幾何插畫；也可以直接說要哪一種，或給品牌色。以機構名義發表的工作簡報，開工前會先問一次風格與主題色。規則見[風格選擇](references/style-selection.md)。
+## 主要功能
 
-| 風格 | 插圖 | 字型 |
-|---|---|---|
-| 扁平幾何插畫（預設） | 素材庫扁平版與程式繪製的圖形，封面與內容頁 | 思源宋體 TC（標題）、思源黑體 TC |
-| 溫暖手繪插畫 | 素材庫手繪版與手繪線條的自繪物件 | 源泉圓體 TW |
-| 簡潔正式 | 不放情境插畫 | 思源黑體 TC 或依需求 |
+- **簡報製作**　從原始資料或既有大綱整理內容，規劃簡報架構、頁面順序與視覺呈現。
+- **簡報改版**　重新設計既有簡報的版面、配色、字體與圖表，可以保留原始文字及指定的設計元素。
+- **局部修改**　針對特定頁面調整排版、間距、對齊、文字大小或其他顯示問題。
+- **簡報評論**　檢視既有簡報的內容、閱讀順序與視覺設計，提供具體的修改建議。
+- **可編輯插畫**　透過程式繪製人物、物件與場景，產出的插畫可以直接在 PowerPoint 中編輯。
+- **品質檢查**　對照來源核對資料，檢查文案、版面配置、文字溢出、物件重疊及實際輸出效果。
 
-內容頁的圖要有說明作用；數值比較與查值用圖表或表格。
+以下是用模擬資料製作的六頁成果報告，包含每月場次、年度比較與講座推廣流程。
 
-## 使用流程
+![校園永續講座六頁成果報告](previews/preview-report.png)
 
-1. 直接說主題、給資料。想指定畫風就說「用手繪風」。
-2. 拿到第一版時，同一則回覆會一併提供：
-   - 目前的畫風與配色。
-   - 依主題推薦的 3–4 組配色和理由。
-   - 適合本主題的素材名稱、頁碼和建議位置。
-   - 另一個「簡報名-選項.pptx」：推薦配色預覽、扁平／手繪對照與全部色票、可直接使用的素材。
-   - 最後直接問要不要改成手繪風（或扁平風）、換配色，或是換素材。
-3. 說要換哪一項，或指定素材（名稱或頁碼）。
-4. 在目標軟體打開檢查成品。
+## 如何使用
 
-正式或不放插畫的簡報只提供配色預覽。
+### 1. 下載與安裝
 
-## 素材庫
+[下載 Personal PPT Design（ZIP）](https://github.com/o3oan/personal-ppt-design/archive/refs/heads/main.zip)
 
-人物、物件與場景共 60 頁，扁平與手繪兩種，都是可編輯的 PowerPoint 圖形。第一次使用時由程式產生（約一分鐘）並存入快取。衣服和彩色物件跟著簡報色盤換色。庫裡沒有的人物可以用同一套畫法現場組合（姿勢、服裝、髮型、年齡、體型），其他物件照主題現畫。
+下載後，將 ZIP 檔交給支援 Skill 安裝及程式執行的 AI 工具，並輸入以下指令。
+
+> 請幫我安裝這個 Skill，並完成第一次使用所需的環境設定。
+
+如果使用的平台提供 Skill 匯入功能，也可以透過該平台的介面安裝。
+
+第一次製作簡報時，AI 會自動檢查所需的套件、字型與執行環境。若有缺少的項目，會先取得你的同意再協助安裝，無須事先自行設定。
+
+實際可使用的功能會依各平台提供的檔案存取、程式執行及安裝權限而有所不同。
+
+### 2. 提供資料與需求
+
+安裝完成後，直接用平常與 AI 對話的方式提出需求即可。如果已經有明確的想法，可以一併提供以下資訊。
+
+| 項目 | 範例 |
+| --- | --- |
+| 簡報用途 | 課堂報告、研究發表、工作提案 |
+| 聽眾 | 同學、教授、主管、客戶 |
+| 報告時間 | 5 分鐘、15 分鐘 |
+| 頁數 | 約 10 頁、不限頁數 |
+| 設計風格 | 手繪插畫、簡潔正式 |
+| 配色 | 深藍色、指定品牌色 |
+| 內容限制 | 保留原文、可以精簡、不可更動數據 |
+
+不需要每一項都填寫，沒有特別指定的部分會依據資料內容與使用情境安排。
+
+### 3. 取得簡報與調整設計
+
+完成新簡報或整份改版的第一版後，除了簡報本身，通常還會收到一份額外的設計選項檔案。
+
+| 檔案 | 內容 |
+| --- | --- |
+| `簡報名稱.pptx` | 製作完成的簡報 |
+| `簡報名稱-選項.pptx` | 3–4 組推薦配色、插畫風格對照與適合使用的素材 |
+
+你可以參考選項檔案，直接告訴 AI 想調整的地方。
+
+> 我喜歡第二組配色，幫我把整份簡報換成這組顏色，封面的插畫改成手繪風，其他內容維持原樣。
+
+如果選擇簡潔正式或不使用插畫，選項檔案只會提供配色預覽。
+
+## 使用範例
+
+### 從原始資料製作簡報
+
+> 請使用 Personal PPT Design，將附件中的研究報告整理成一份 10 分鐘的課堂簡報。聽眾是沒有讀過這篇論文的同學，請著重介紹研究問題、研究方法與研究結果，保留重要數據及文獻來源。
+
+### 將大綱製作成簡報
+
+> 根據我提供的大綱製作一份 16:9 的 PowerPoint，使用溫暖的手繪插畫風格。這是一場 5 分鐘的分享，文字盡量精簡，可以依照內容調整頁數。
+
+### 重新設計既有簡報
+
+> 這份簡報的內容已經定稿，請完整保留所有文字、數據與頁面順序，重新設計版面、字體與配色。整體風格希望簡潔正式，不需要插畫。
+
+### 修改特定頁面
+
+> 請幫我重新設計第 5 頁的研究架構圖，調整箭頭、變項位置及文字大小，其他頁面不要修改。
+
+### 檢視簡報並提供建議
+
+> 請逐頁檢查這份簡報，從內容、閱讀順序、資訊密度與視覺設計提出修改建議，並說明原因。先不要修改原始檔案。
+
+## 設計風格
+
+目前提供三種主要風格，也可以依照個人偏好、品牌規範或參考圖片調整。
+
+以下用同一場市集的三頁簡報，比較不同風格如何呈現攤位類型、報名流程和攤位配置。範例使用模擬資料，預覽圖以 Noto Serif CJK TC 與 Noto Sans CJK TC 代替預設字型。
+
+### 扁平幾何插畫（預設）
+
+使用幾何圖形與色塊繪製人物、物件及場景，搭配簡潔的文字排版。適合課堂報告、知識分享及主題介紹。標題預設使用思源宋體 TC，內文使用思源黑體 TC。
+
+![扁平幾何插畫呈現攤位類型、報名流程及配置圖](previews/preview-flat.png)
+
+### 溫暖手繪插畫
+
+使用帶有手繪線條的插畫與圓體字型，整體視覺較為柔和。適合個人分享、教育訓練、活動介紹及較輕鬆的簡報。標題與內文預設使用源泉圓體 TW。
+
+![手繪插畫呈現相同的市集簡報](previews/preview-hand.png)
+
+### 簡潔正式
+
+以文字、圖表、表格及留白為主，不使用情境插畫。適合研究發表、商業提案、工作報告及正式場合。預設字型為思源黑體 TC。
+
+![簡潔正式版以表格整理報名分工與攤位編號](previews/preview-formal.png)
+
+一般情況下，未指定風格時會使用扁平幾何插畫。若是以公司、學校或其他機構名義發表的簡報，會在製作前確認尚未指定的設計風格與主題色。局部修改既有簡報時，則會沿用原本的設計。
+
+## 插畫與素材庫
+
+內建共 60 頁的人物、物件與場景素材，提供扁平及手繪兩種版本。
+
+![插畫素材庫選輯，包含人物、物件與三個完整場景](previews/preview-catalog.png)
+
+所有內建插畫皆由程式繪製，使用 PowerPoint 可編輯的圖形組成，因此可以在取得簡報後自行調整。
+
+- 移動、縮放或重新組合物件
+- 修改人物服裝與物件顏色
+- 配合簡報主題更換配色
+- 請 AI 依照需求繪製素材庫以外的人物與物件
+
+第一次使用時，程式會自動產生素材庫並暫存，約需一分鐘。如果想事先瀏覽素材，也可以直接請 AI 匯出完整目錄。
+
+> 請幫我產生這個 Skill 的完整插畫素材目錄，讓我挑選想使用的素材。
+
+[查看素材庫說明](references/illustration-library.md)
+
+## 配色
+
+Skill 內建多組色票，製作時會依照簡報主題選擇適合的配色，也可以直接指定喜歡的顏色或提供品牌色碼。
+
+> 使用深綠色作為主色，搭配米白色背景。
+
+> 請使用公司的品牌色 `#174A72`，其他顏色由你搭配。
+
+> 先提供幾組適合這個主題的配色讓我選擇。
+
+<details>
+<summary>展開查看完整配色預覽與色碼</summary>
+
+![各組色票在淺底內容頁與深底封面的呈現效果](previews/preview-palettes.png)
+
+</details>
+
+[查看完整色票設定](config/design-palettes.json)
+
+## 設計與編輯原則
+
+這個 Skill 預設以現場投影及口頭報告的閱讀需求進行設計。
+
+### 版面與字體
+
+- 依照內容安排版面，避免整份簡報重複使用相同構圖。
+- 透過字體大小、粗細、對齊及留白區分資訊層級。
+- 預設使用 16:9 的投影片比例。
+- 現場投影設定下，自編文字最小字級為 20 pt。
+- 整份簡報盡量控制在三種字級。
+
+### 內容與文案
+
+- 依照報告時間與聽眾調整資訊量。
+- 保留原始資料中的數據、單位、引用與必要限制。
+- 依照使用者授權的範圍精簡或重組內容。
+- 使用繁體中文時，優先採用臺灣常用語及自然的表達方式。
+
+### 圖表與資訊呈現
+
+- 比較數據時，使用具有共同基準的圖表。
+- 需要查閱精確數值時，使用表格。
+- 說明流程、架構或概念關係時，使用圖解。
+- 插畫依內容需要使用，避免影響資訊閱讀。
+
+以上設計偏好可以依照實際需求調整。
+
+## 常見問題
+
+### 需要會寫程式嗎？
+
+不需要。一般使用時，透過對話提供資料與需求即可，相關程式由 AI 協助執行。
+
+### 可以使用自己的字型或配色嗎？
+
+可以。你可以提供字型名稱、品牌色碼、設計規範或參考圖片。指定字型需要在執行環境中可用。
+
+### 可以只改排版，不修改文字嗎？
+
+可以。提出需求時說明文字已經定稿，或指定需要完整保留的內容即可。
+
+### 製作完成後還能自行編輯嗎？
+
+可以。文字、原生圖表、表格及程式繪製的插畫都可以在 PowerPoint 中繼續編輯。外部圖片本身仍會保留為圖片格式。
+
+### 可以在沒有程式執行功能的 AI 平台使用嗎？
+
+仍可參考 Skill 中的設計與編輯規則，進行簡報規劃、文案修改及設計評論。實際產生 PowerPoint 檔案及執行自動檢查則需要相應的執行環境。
+
+### 下載後需要另外安裝字型嗎？
+
+套件本身不包含字型。第一次使用時會檢查所選風格需要的字型，若有缺少，可以請 AI 協助安裝或改用其他字型。
+
+在不同電腦開啟簡報時，也建議確認該裝置是否具備相同字型，以避免換行及排版差異。
+
+## 進階安裝與技術文件
+
+一般使用者可以略過此章節。以下內容提供給希望手動安裝、修改設計設定或測試程式功能的使用者。
+
+<details>
+<summary>手動安裝</summary>
+
+### Claude Code
 
 ```sh
-python -B scripts/asset_library.py list               # 名稱與頁碼
-python -B scripts/asset_library.py build 新資料夾      # 產生整套目錄簡報
-python -B scripts/style_options.py 新檔名.pptx        # 畫風、配色與素材樣本（--recommend id,id,id 加配色預覽頁）
+git clone https://github.com/o3oan/personal-ppt-design.git ~/.claude/skills/personal-ppt-design
 ```
 
-第一版交付時的選項樣本和回覆文字由 `scripts/deliver_options.py` 產生，做法見[第一版交付後](references/after-first-draft.md)。
-
-## 安裝
-
-資料夾名稱必須是 `personal-ppt-design`。Claude Code：
+### Codex
 
 ```sh
-git clone https://github.com/o3oan/personal-ppt-design ~/.claude/skills/personal-ppt-design
+git clone https://github.com/o3oan/personal-ppt-design.git ~/.codex/skills/personal-ppt-design
 ```
 
-Codex 放到 `~/.codex/skills/personal-ppt-design`。也可以下載 ZIP 解壓到同一位置（GitHub 下載的資料夾名稱會多出分支名，請改回）。Python 依賴見下方「在本機測試」。
+若使用 ZIP 手動安裝，請將解壓縮後的資料夾重新命名為 `personal-ppt-design`，並保留完整的目錄結構。
 
-## 開始使用
+</details>
 
-解壓後保留完整的 `personal-ppt-design/` 資料夾；[SKILL.md](SKILL.md) 位於根目錄，profiles、references、config、schemas、scripts、examples、tests 與它同層。在允許匯入 Skill 的環境依該環境的操作方式選取套件；無法執行程式時，仍可依入口及 references 做設計評論，記錄無法完成的實作檢查。
+<details>
+<summary>執行環境與依賴套件</summary>
 
-可直接指定「將附件中的定稿改成 16:9 現場簡報，保留原文與所有引文」或「只評論第 4 頁的比較圖」。圖表、表格與圖解以 Compiler 優先；插畫頁用插畫工具直接繪製（Controlled Direct）。單一特殊頁走 Hybrid；整體構圖超出前兩者時走 Controlled Direct。現有檔案採保存式編修。操作與證據要求見[製作指引](references/production.md)。
+目前本機測試使用 Python 3.12。
 
-## 在本機測試
+- Python 依賴套件請參考 [requirements.txt](requirements.txt)。
+- 自動渲染與逐頁檢查需要 LibreOffice 及 Poppler。
+- CairoSVG 需要系統的 cairo 函式庫。
 
-使用可執行 Python 的環境（測試版本為 3.12）。完整自動渲染需 LibreOffice 及 Poppler；CairoSVG 另需系統的 cairo 函式庫；字型盤點依平台使用 fontconfig 或本機目錄。這些工具與字型皆需另備。
-
-**1. 安裝系統工具與 Python 依賴（macOS 範例）**
+macOS 安裝範例，請在 Skill 根目錄執行。
 
 ```sh
 brew install cairo poppler
 brew install --cask libreoffice
-brew install --cask font-noto-sans-cjk-tc
-python3 -m venv ~/.venvs/ppt && source ~/.venvs/ppt/bin/activate
-pip install -r requirements.txt
-export DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib
+
+python3 -m venv ~/.venvs/ppt
+source ~/.venvs/ppt/bin/activate
+python -m pip install -r requirements.txt
+
+export DYLD_FALLBACK_LIBRARY_PATH="$(brew --prefix)/lib"
 ```
 
-`pip install` 不會安裝 cairo。找不到時會出現 `no library called "cairo-2" was found`，含 SVG 的功能與部分測試會失敗。Intel Mac 將路徑改為 `/usr/local/lib`。Windows、Linux 尚未驗證。
+檢查不同風格所需的執行環境，依使用的風格選一行執行。
 
-**2. 從 Skill 根目錄執行檢查**
+```sh
+python -B scripts/style_preflight.py --style flat
+python -B scripts/style_preflight.py --style illustrated
+python -B scripts/style_preflight.py --style formal
+```
+
+Windows 與 Linux 的完整實機測試尚未完成。
+
+</details>
+
+<details>
+<summary>自訂設計規範</summary>
+
+可以參考 [Custom Profile 範例](profiles/custom-profile.example.md)，建立自己的設計偏好。
+
+預設的字級與線條設定收錄於 [Live Presentation Preset](config/presets/live-presentation.json)。
+
+如需修改程式使用的檢查門檻，可在套件外建立 JSON 設定檔。
+
+```json
+{
+  "minimum_pt": 16,
+  "body_pt": 18,
+  "preferred_size_count": 4,
+  "diagram_line_pt": 1.75
+}
+```
+
+將環境變數 `PERSONAL_DESIGN_DEFAULTS` 指向該檔案，製作與檢查時使用相同設定。
+
+</details>
+
+<details>
+<summary>本機測試與範例</summary>
+
+在 Skill 根目錄執行以下指令。
 
 ```sh
 python -B scripts/workflow.py verify-package
@@ -89,25 +304,32 @@ python -B examples/quickstart_deck.py ../quickstart-project
 python -B scripts/workflow.py build ../quickstart-project/deck-spec.json --root ../quickstart-project --outdir ../quickstart-out
 ```
 
-- `unittest` 不要加 `-t`。
-- 專案與輸出資料夾必須是尚未存在的新資料夾。
-- `build` 回報 `REVIEW_REQUIRED` 是正常的：本地檢查已完成，G1–G4 仍需獨立複核。
-- 第一次寫規格請看[規格快速上手](references/spec-quickstart.md)。
+專案及輸出資料夾需使用尚未存在的路徑。
 
-範例會生成合成來源、規格、PPTX、渲染圖與 QA 報告。這個工程範例可用於檢查編譯與原生物件；正式交付仍須使用實際來源、選用字型預檢及 G1–G4。若目標程式會另存或播放檔案，還需以該程式檢查。套件完整性、Python 工具及合成案例是本機測試範圍。各主機的帳戶啟用、Windows／Linux 實機、PowerPoint 互動與播放尚未驗證。
+回傳 `REVIEW_REQUIRED` 表示自動檢查已完成，仍需進一步複核內容、文案、設計及實際輸出結果。
 
-## 自訂風格
+</details>
 
-在任務中指定[自訂 profile 範例](profiles/custom-profile.example.md)那樣的專案文字檔即可。明確要求可改寫 Default；Core 涵蓋來源、權限、素材權利與驗收。繁中工作可將環境變數 `PERSONAL_DESIGN_LOCALE` 設為 `zh-TW`，其他語言使用實際語言標籤。語言標籤、字型涵蓋與實際渲染是不同檢查。
+<details>
+<summary>更多技術文件</summary>
 
-Python 製作與字級檢查工具預設採用 [16:9 現場投影 preset](config/presets/live-presentation.json)。其中 20 pt 是該設定啟用後對所有自編文字的最低值；40／28／20 是角色起點。用正文 20–24 pt 的一致尺度、約三種字級及圖解線寬 2.5 pt 起稿，封面可有獨立尺度。其他媒介先確定閱讀條件，在專案中記錄適合的尺度與角色值。
+- [Skill 入口與執行規則](SKILL.md)
+- [視覺設計預設](profiles/editorial-visual.md)
+- [文案編輯與校稿](profiles/zh-tw-editorial.md)
+- [風格選擇](references/style-selection.md)
+- [版面配置](references/layouts.md)
+- [插畫素材庫](references/illustration-library.md)
+- [簡報製作流程](references/production.md)
+- [規格快速上手](references/spec-quickstart.md)
+- [交付前品質檢查](references/production-qa.md)
+- [執行環境與平台支援](references/platform-runtime.md)
 
-需要讓工程工具套用不同門檻時，在套件外建立 JSON，例如 `{"minimum_pt":16,"body_pt":18,"preferred_size_count":4,"diagram_line_pt":1.75}`。將 `PERSONAL_DESIGN_DEFAULTS` 設為該檔路徑，再啟動製作及所有 QA 命令；同一案各步使用相同設定。另可設定 `maximum_family_count`。cover_pt、title_pt、note_pt 與 body_range_pt 是供作者參考的起點；builder 的文字物件若省略 pt 會採用 body_pt。封面、標題及註記可在物件規格明訂字級。這個檔案僅接受列出的數值鍵。驗證時以相同設定另啟 Python 程序。
+</details>
 
-## 色票
+## License
 
-依主題選（[風格選擇](references/style-selection.md)「配色」）。`python scripts/workflow.py palettes --preview 新檔名.png` 產生預覽；設定在 `config/design-palettes.json`。
+Copyright © 2026 Anna
 
-## 字型
+本專案的程式、文件與插畫採用 [MIT License](LICENSE) 授權。
 
-思源黑體 TC、思源宋體 TC、源泉圓體 TW。套件不附字型；缺字型時會先詢問，再從官方來源安裝或改用其他字型。
+套件不包含第三方圖片與字型。其他依賴套件的授權資訊請參考 [Third Party Notices](THIRD_PARTY_NOTICES.md)。
