@@ -1,0 +1,232 @@
+{
+  "palettes": [
+    {
+      "id": "ink-blue-red",
+      "name": "黑藍紅",
+      "use": "一般工作、學術與需要清楚標示重點的簡報",
+      "background": "F8F9FA",
+      "surface": "FFFFFF",
+      "ink": "202832",
+      "muted": "677381",
+      "line": "C9D0D6",
+      "primary": "24558C",
+      "accent": "B43F45",
+      "family": "blue-red"
+    },
+    {
+      "id": "nordic-blue-red",
+      "name": "北歐識別藍紅",
+      "use": "需要更鮮明、正式的藍紅對比時選用",
+      "background": "FFFFFF",
+      "surface": "FFFFFF",
+      "ink": "454547",
+      "muted": "696A6C",
+      "line": "C8CACC",
+      "primary": "385988",
+      "accent": "B90C2F",
+      "reference": "https://pub.norden.org/designmanual-en/designmanual-en.pdf",
+      "family": "blue-red",
+      "variant_of": "ink-blue-red"
+    },
+    {
+      "id": "sage-olive",
+      "name": "奶油白・鼠尾草綠",
+      "family": "sage-olive",
+      "use": "自然、教育、服務與舒緩的敘事型內容",
+      "background": "FBF9F3",
+      "surface": "FFFFFF",
+      "ink": "3B352F",
+      "title": "5F6F4B",
+      "muted": "3B352F",
+      "line": "C6D0B4",
+      "primary": "7A8B64",
+      "accent": "C6D0B4",
+      "color_roles": {
+        "C6D0B4": "淺色底與次要圖形，不作小字",
+        "7A8B64": "圖表焦點與標示，大段文字使用 ink"
+      }
+    },
+    {
+      "id": "wine-coffee",
+      "name": "米白・酒紅",
+      "family": "wine-coffee",
+      "use": "文化、企劃、正式但溫暖的敘事",
+      "background": "F4EBDD",
+      "surface": "FFFFFF",
+      "ink": "3A2A24",
+      "muted": "3A2A24",
+      "line": "B7A99A",
+      "primary": "7B1E2B",
+      "accent": "B7A99A",
+      "color_roles": {
+        "B7A99A": "次要圖形與分隔，不作小字",
+        "7B1E2B": "少量重點與圖表焦點"
+      }
+    },
+    {
+      "id": "mist-navy",
+      "name": "淺灰藍・深海軍藍",
+      "family": "mist-navy",
+      "use": "需要安靜、理性、低彩度視覺的內容",
+      "background": "E8EEF2",
+      "surface": "FFFFFF",
+      "ink": "243447",
+      "muted": "243447",
+      "line": "A6A6A6",
+      "primary": "243447",
+      "accent": "AFC4D5",
+      "color_roles": {
+        "AFC4D5": "次要圖形與淺色區塊，不作小字",
+        "A6A6A6": "輔助線與中性圖形，不作小字",
+        "243447": "正文、標題與圖表焦點"
+      }
+    },
+    {
+      "id": "cream-orange",
+      "name": "米白・奶油黃・橙",
+      "family": "cream-orange",
+      "use": "活動、教育與需要較明亮氣氛的內容",
+      "background": "FFF7E8",
+      "surface": "FFFFFF",
+      "ink": "4A3428",
+      "muted": "4A3428",
+      "line": "F7D98B",
+      "primary": "4A3428",
+      "accent": "E98B3A",
+      "color_roles": {
+        "F7D98B": "大面積淺色或次要圖形，不作小字",
+        "E98B3A": "少量重點圖形；小字使用 ink"
+      }
+    },
+    {
+      "id": "warm-paper",
+      "name": "暖紙白・黑藍紅",
+      "family": "warm-paper",
+      "use": "溫暖手繪插畫風格；內容頁與插畫頁共用",
+      "background": "F4F1EA",
+      "surface": "FFFDF8",
+      "ink": "202832",
+      "muted": "3F4854",
+      "line": "C9C4B8",
+      "primary": "24558C",
+      "accent": "B43F45"
+    },
+    {
+      "id": "flat-brick",
+      "name": "米色・磚紅",
+      "family": "flat-brick",
+      "use": "扁平幾何插畫風格；內容頁與插畫共用",
+      "background": "F2ECE0",
+      "surface": "F9F5EF",
+      "ink": "29231F",
+      "muted": "4A413A",
+      "line": "CBBA9E",
+      "primary": "9B3A1F",
+      "accent": "9B3A1F"
+    },
+    {
+      "id": "indigo",
+      "name": "靛藍・赭金",
+      "use": "文化、歷史、閱讀（依主題挑選的起點，非固定對應）",
+      "background": "F7F5EF",
+      "surface": "FFFFFF",
+      "ink": "23262E",
+      "muted": "23262E",
+      "line": "CFC9B8",
+      "primary": "2E4374",
+      "accent": "704807",
+      "family": "indigo"
+    },
+    {
+      "id": "pine",
+      "name": "松綠・陶土",
+      "use": "環境、社區、永續（依主題挑選的起點，非固定對應）",
+      "background": "F4F3EC",
+      "surface": "FFFFFF",
+      "ink": "22302B",
+      "muted": "22302B",
+      "line": "C5CDBE",
+      "primary": "1F5C4C",
+      "accent": "843B1F",
+      "family": "pine"
+    },
+    {
+      "id": "plum",
+      "name": "莓紫・芥黃",
+      "use": "藝文、策展（依主題挑選的起點，非固定對應）",
+      "background": "F8F4F2",
+      "surface": "FFFFFF",
+      "ink": "2E2430",
+      "muted": "2E2430",
+      "line": "D6C8CE",
+      "primary": "6B2D5C",
+      "accent": "685006",
+      "family": "plum"
+    },
+    {
+      "id": "cobalt",
+      "name": "石墨・鈷藍",
+      "use": "專業、企業、研究（依主題挑選的起點，非固定對應）",
+      "background": "F7F7F5",
+      "surface": "FFFFFF",
+      "ink": "222428",
+      "muted": "222428",
+      "line": "CBCDD1",
+      "primary": "3A404A",
+      "accent": "1E4CAF",
+      "family": "cobalt"
+    },
+    {
+      "id": "teal",
+      "name": "青碧・珊瑚",
+      "use": "服務、健康、流程（依主題挑選的起點，非固定對應）",
+      "background": "F2F6F5",
+      "surface": "FFFFFF",
+      "ink": "1F2E33",
+      "muted": "1F2E33",
+      "line": "BFD1CF",
+      "primary": "155A62",
+      "accent": "8D3420",
+      "family": "teal"
+    },
+    {
+      "id": "cocoa",
+      "name": "可可・天青",
+      "use": "生活、手作、餐飲（依主題挑選的起點，非固定對應）",
+      "background": "F6F1EA",
+      "surface": "FFFFFF",
+      "ink": "352821",
+      "muted": "352821",
+      "line": "D5C6B4",
+      "primary": "6A4632",
+      "accent": "1F5773",
+      "family": "cocoa"
+    },
+    {
+      "id": "moss",
+      "name": "苔綠・莓紅",
+      "use": "自然、戶外、生態（依主題挑選的起點，非固定對應）",
+      "background": "F5F6F0",
+      "surface": "FFFFFF",
+      "ink": "253026",
+      "muted": "253026",
+      "line": "CBD0BA",
+      "primary": "46582F",
+      "accent": "942748",
+      "family": "moss"
+    },
+    {
+      "id": "navy",
+      "name": "海軍藍・南瓜",
+      "use": "活動、教育、公共（依主題挑選的起點，非固定對應）",
+      "background": "FAF6EE",
+      "surface": "FFFFFF",
+      "ink": "1E2A3F",
+      "muted": "1E2A3F",
+      "line": "D8CDB8",
+      "primary": "1E3A5F",
+      "accent": "863C0E",
+      "family": "navy"
+    }
+  ]
+}

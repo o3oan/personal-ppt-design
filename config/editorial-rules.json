@@ -1,0 +1,57 @@
+{
+  "version": "editorial-rules-1",
+  "profile_version": "editorial-1",
+  "candidate_patterns": [
+    {
+      "rule_id": "E01",
+      "id": "abstract_value",
+      "patterns": [
+        "賦能",
+        "價值創造",
+        "智慧協同",
+        "全方位",
+        "高效(?:化|能)?",
+        "打造"
+      ],
+      "reason": "確認是否有具體對象、行動或證據；不自動替換。"
+    },
+    {
+      "rule_id": "E04",
+      "id": "formulaic_pair",
+      "patterns": [
+        "不僅[^。！？\\n]{1,60}(?:更|也|還)",
+        "不只[^。！？\\n]{1,60}(?:更|也|還)"
+      ],
+      "reason": "檢視是否為必要遞進，勿僅因規則命中而改寫。"
+    },
+    {
+      "rule_id": "E06",
+      "id": "counted_list_intro",
+      "patterns": [
+        "(?:目前)?(?:已)?完成[一二三四五六七八九十百0-9]+項工作[：:]",
+        "(?:以下|下列)[一二三四五六七八九十百0-9]+(?:個|項|點)[^。！？\\n]{0,8}[：:]"
+      ],
+      "reason": "檢視數量是否已清楚呈現，或是否具有實質資訊。"
+    }
+  ],
+  "term_suggestions": [
+    {
+      "pattern": "視頻",
+      "suggestion": "影片"
+    },
+    {
+      "pattern": "軟件",
+      "suggestion": "軟體"
+    },
+    {
+      "pattern": "數據庫",
+      "suggestion": "資料庫"
+    }
+  ],
+  "review_heuristics": {
+    "minimum_duplicate_chars": 8,
+    "prefix_chars": 8,
+    "minimum_prefix_chars": 12
+  },
+  "limits": "All pattern and repetition matches are review candidates, not author identification or automatic defects. No automatic title wording checks; no fixed text-density threshold."
+}

@@ -1,0 +1,13 @@
+{
+  "version": "editorial-view-1",
+  "authority": "B",
+  "medium": "presentation",
+  "delivery_mode": "live",
+  "language": "zh-TW",
+  "blocks": [
+    {"id": "p1:title", "page_id": "p1", "role": "title", "text": "專案執行現況", "locked": false, "source_ids": []},
+    {"id": "p1:body", "page_id": "p1", "role": "body", "text": "目前已完成三項工作：\n建立資料來源清單\n確認資料庫欄位與關聯\n建立每週更新機制", "locked": false, "source_ids": ["synthetic-example"]},
+    {"id": "p1:quote", "page_id": "p1", "role": "source", "text": "原始引用：打造全方位的體驗", "locked": true, "source_ids": ["synthetic-example"]}
+  ],
+  "note": "Synthetic fixture, not real project evidence. Roles and locks explicitly assigned."
+}

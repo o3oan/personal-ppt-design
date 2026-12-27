@@ -1,0 +1,21 @@
+{
+  "scope": "16:9 live projection",
+  "minimum_pt": 20,
+  "maximum_family_count": 3,
+  "preferred_size_count": 3,
+  "cover_pt": 40,
+  "title_pt": 28,
+  "body_pt": 20,
+  "note_pt": 20,
+  "body_range_pt": [
+    20,
+    24
+  ],
+  "diagram_line_pt": 2.5,
+  "application": "Enforce the active minimum on all authored text, including labels and sources. Role sizes and counts are starting points. Cover-only sizes may differ. Set a project minimum for another reading context.",
+  "composition": {
+    "foreground_threshold_rgb": 35,
+    "upper_mass_review_ratio": 0.72,
+    "bottom_blank_review_fraction": 0.25
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "fonts": [
+    {
+      "id": "gensen-tw",
+      "aliases": [
+        "GenSen Rounded TW",
+        "GenSenRounded TW",
+        "GenSenRounded2 TW",
+        "源泉圓體月",
+        "源泉圓體 TW"
+      ],
+      "reference_release_url": "https://github.com/ButTaiwan/gensen-font/releases/tag/v2.100"
+    },
+    {
+      "id": "source-han-sans",
+      "aliases": [
+        "Source Han Sans TC",
+        "Source Han Sans TW",
+        "思源黑體"
+      ],
+      "reference_release_url": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R"
+    },
+    {
+      "id": "source-han-serif",
+      "aliases": [
+        "Source Han Serif TC",
+        "Source Han Serif TW",
+        "思源宋體"
+      ],
+      "reference_release_url": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R"
+    }
+  ]
+}

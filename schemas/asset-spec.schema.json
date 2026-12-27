@@ -1,0 +1,310 @@
+{
+  "type": "object",
+  "properties": {
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "origin": {
+            "enum": [
+              "original",
+              "licensed",
+              "provided",
+              "generated"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rights": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "cleared",
+                  "unknown",
+                  "restricted"
+                ]
+              },
+              "basis": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "status",
+              "basis",
+              "reference"
+            ],
+            "additionalProperties": false
+          },
+          "role": {
+            "enum": [
+              "evidence",
+              "explanation",
+              "metaphor",
+              "context",
+              "artistic"
+            ]
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "brief_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "tool": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "brief_id",
+              "tool",
+              "record"
+            ],
+            "additionalProperties": false
+          },
+          "protected_regions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "box": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                }
+              },
+              "required": [
+                "label",
+                "box"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          },
+          "poster_frame": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "file",
+          "sha256",
+          "origin",
+          "source",
+          "rights",
+          "role"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "placements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "page_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "asset_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "inches": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "mode": {
+            "enum": [
+              "contain",
+              "cover"
+            ]
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "crop": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "reuse_reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "page_id",
+          "object_id",
+          "asset_id",
+          "inches",
+          "mode",
+          "purpose"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "briefs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "enum": [
+              "evidence",
+              "explanation",
+              "metaphor",
+              "context",
+              "artistic"
+            ]
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "composition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aspect_ratio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "medium": {
+            "type": "string",
+            "minLength": 1
+          },
+          "palette": {
+            "type": "string",
+            "minLength": 1
+          },
+          "shape_language": {
+            "type": "string",
+            "minLength": 1
+          },
+          "texture": {
+            "type": "string",
+            "minLength": 1
+          },
+          "perspective": {
+            "type": "string",
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          },
+          "background": {
+            "type": "string",
+            "minLength": 1
+          },
+          "restrictions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "visual_language_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "page_specific_variation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "role",
+          "subject",
+          "composition",
+          "aspect_ratio",
+          "medium",
+          "palette",
+          "shape_language",
+          "texture",
+          "perspective",
+          "detail",
+          "background",
+          "restrictions",
+          "visual_language_id",
+          "page_specific_variation"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "review_ppi": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "similarity_review_distance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.5
+    }
+  },
+  "required": [
+    "assets",
+    "placements",
+    "briefs",
+    "review_ppi",
+    "similarity_review_distance"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

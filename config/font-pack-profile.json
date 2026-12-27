@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "families": {
+    "gensen-tw": {"family": "GenSenRounded2 TW", "version": "2.100", "faces": ["EL", "L", "R", "M", "B", "H"]},
+    "source-han-sans": {"family": "Source Han Sans TC", "version": "2.005", "faces": ["ExtraLight", "Light", "Normal", "Regular", "Medium", "Bold", "Heavy"]},
+    "source-han-serif": {"family": "Source Han Serif TC", "version": "2.003", "faces": ["ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bold", "Heavy"]}
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "kind",
+    "source_id",
+    "context",
+    "data",
+    "font",
+    "font_pt",
+    "relationship"
+  ],
+  "properties": {
+    "kind": {
+      "enum": [
+        "chart",
+        "diagram",
+        "table"
+      ]
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "object"
+    },
+    "data": {
+      "type": "object"
+    },
+    "font": {
+      "type": "string",
+      "minLength": 1
+    },
+    "font_pt": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "relationship": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chart_type": {
+      "enum": [
+        "bar",
+        "line",
+        "stacked",
+        "scatter"
+      ]
+    },
+    "data_labels": {
+      "type": "boolean"
+    },
+    "label_number_format": {
+      "type": "string",
+      "minLength": 1
+    },
+    "axis": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number"
+      }
+    },
+    "axis_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "positions": {
+      "$ref": "#/$defs/rectmap"
+    },
+    "edge_labels": {
+      "$ref": "#/$defs/rectmap"
+    },
+    "weights": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      }
+    },
+    "alignments": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    "style": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text_color": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "node_fill": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "rule_header": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "rule_body": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "table_header": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "table_body": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        },
+        "highlight": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "points"
+          ],
+          "properties": {
+            "points": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "accents": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9A-Fa-f]{6}$"
+              }
+            },
+            "neutral": {
+              "type": "string",
+              "pattern": "^[0-9A-Fa-f]{6}$"
+            }
+          }
+        },
+        "table_variant": {
+          "type": "string",
+          "enum": [
+            "plain",
+            "filled"
+          ]
+        },
+        "palette": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9A-Fa-f]{6}$"
+          }
+        },
+        "highlight_series": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "names"
+          ],
+          "properties": {
+            "names": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "type": "string"
+              }
+            },
+            "accents": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9A-Fa-f]{6}$"
+              }
+            },
+            "neutrals": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9A-Fa-f]{6}$"
+              }
+            }
+          }
+        },
+        "axis_title": {
+          "type": "boolean"
+        },
+        "hide_value_axis": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "chart"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "chart_type",
+          "axis"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "diagram"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "positions",
+          "edge_labels"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "table"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "weights",
+          "alignments"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "rectmap": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+python-pptx>=1.0,<2
+Pillow>=10,<13
+numpy>=1.24,<3
+fonttools>=4.40,<5
+jsonschema>=4.18,<5
+lxml>=4.9,<7
+PyMuPDF>=1.23,<2
+CairoSVG>=2.7,<3
+defusedxml>=0.7,<1

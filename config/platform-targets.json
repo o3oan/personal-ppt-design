@@ -1,0 +1,26 @@
+{
+  "codex": {
+    "deployment": "Check host import and execution permissions locally",
+    "native_adapter": null
+  },
+  "claude-code": {
+    "deployment": "Check host import and execution permissions locally",
+    "native_adapter": null
+  },
+  "chatgpt": {
+    "deployment": "Check host import and execution permissions locally",
+    "native_adapter": null
+  },
+  "claude": {
+    "deployment": "Check host import and execution permissions locally",
+    "native_adapter": null
+  },
+  "claude-powerpoint": {
+    "deployment": "Check host import and execution permissions locally",
+    "native_adapter": "powerpoint_adapter.py"
+  },
+  "other": {
+    "deployment": "Check host import and execution permissions locally",
+    "native_adapter": null
+  }
+}

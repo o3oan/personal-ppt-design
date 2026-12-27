@@ -1,0 +1,2 @@
+# keep bytes unchanged, or the package integrity check fails on checkout
+* -text
